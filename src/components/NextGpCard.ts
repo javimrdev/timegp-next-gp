@@ -173,8 +173,8 @@ class NextGpCard extends HTMLElement {
 
     if (daysEl) daysEl.textContent = String(timeLeft.days);
     if (hoursEl) hoursEl.textContent = String(timeLeft.hours);
-    if (minutesEl) minutesEl.textContent = String(timeLeft.minutes);
-    if (secondsEl) secondsEl.textContent = String(timeLeft.seconds);
+    if (minutesEl) minutesEl.textContent = String(timeLeft.minutes).padStart(2, '0');
+    if (secondsEl) secondsEl.textContent = String(timeLeft.seconds).padStart(2, '0');
   }
 
   startCountdown(): void {
